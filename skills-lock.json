@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "postgres-query-expert": {
+      "source": "ratacat/claude-skills",
+      "sourceType": "github",
+      "skillPath": "skills/postgres-query-expert/SKILL.md",
+      "computedHash": "d6b433dbdd8030bdf828f5b0715de3cccba01fb03f21c63af181e79528bf53b0"
+    }
+  }
+}
